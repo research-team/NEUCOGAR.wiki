@@ -14,14 +14,44 @@
 <td></td>
 </tr>
 <tr>
-<td>Dopamine (DA)</td>
-<td>Ventral tegmental area</td>
-<td>Reward, reinforcement, motivation</td>
+<td>Striatum</td>
+<td>720 000 000</td>
+<td></td>
 </tr>
 <tr>
-<td>Noradrenaline (NE)</td>
-<td>Tyrosine Locus ceruleus</td>
-<td>Attention, vigilance, activity</td>
+<td>STN: subthalamic nucleus</td>
+<td>560 000 - 870 000</td>
+<td>13 600</td>
+</tr>
+<tr>
+<td>SNc: substantia nigra compacta</td>
+<td>300 000 - 550 000</td>
+<td>7 200</td>
+</tr>
+<tr>
+<td>SNr: substantia nigra reticulata</td>
+<td>260 000</td>
+<td>26 300</td>
+</tr>
+<tr>
+<td>Thalamus</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>GPe: globus pallidus external</td>
+<td>1 000 000 - 1 460 000</td>
+<td>46 000</td>
+</tr>
+<tr>
+<td>GPi: globus pallidus internal</td>
+<td>310 000 - 350 000</td>
+<td>3 200</td>
+</tr>
+<tr>
+<td>Basal Ganglia</td>
+<td>86 000 000 000</td>
+<td>2 790 000</td>
 </tr>
 </tbody>
 </table>
