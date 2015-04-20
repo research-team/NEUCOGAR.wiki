@@ -2,16 +2,16 @@
 <table>
 <thead>
 <tr>
-<th>Monoamine</th>
-<th>Area projecting to the cerebral cortex</th>
-<th>Assumed axis representation</th>
+<th>Emotional loop parts</th>
+<th>Human</th>
+<th>Rat</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Serotonin (5-HT)</td>
-<td>Raphe nuclei</td>
-<td>Self confidence, inner strength, satisfaction</td>
+<td>Cortex</td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Dopamine (DA)</td>
