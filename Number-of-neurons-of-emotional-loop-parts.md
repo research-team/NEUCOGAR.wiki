@@ -10,7 +10,7 @@
 <tbody>
 <tr>
 <td>Cortex</td>
-<td></td>
+<td>10 000 000 000 - 100 000 000 000</td>
 <td></td>
 </tr>
 <tr>
