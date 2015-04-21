@@ -24,6 +24,11 @@
 <td>15 000 000 - 22 000 000</td>
 </tr>
 <tr>
+<td>Motor cortex</td>
+<td>1 290 000 000</td>
+<td></td>
+</tr>
+<tr>
 <td>Striatum</td>
 <td>720 000 000</td>
 <td></td>
