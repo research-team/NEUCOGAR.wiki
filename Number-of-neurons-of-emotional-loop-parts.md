@@ -9,6 +9,11 @@
 </thead>
 <tbody>
 <tr>
+<td>Whole nervous system</td>
+<td>86 000 000 000</td>
+<td>200 000 000</td>
+</tr>
+<tr>
 <td>Cortex</td>
 <td>10 000 000 000 - 100 000 000 000</td>
 <td></td>
