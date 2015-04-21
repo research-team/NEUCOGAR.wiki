@@ -19,6 +19,11 @@
 <td></td>
 </tr>
 <tr>
+<td>Cerebral cortex</td>
+<td>19 000 000 000 - 23 000 000 000</td>
+<td>15 000 000 - 22 000 000</td>
+</tr>
+<tr>
 <td>Striatum</td>
 <td>720 000 000</td>
 <td></td>
