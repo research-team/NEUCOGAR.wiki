@@ -20,12 +20,12 @@
 </tr>
 <tr>
 <td>Motor cortex</td>
-<td>1290KK</td>
+<td>1 290 000 000</td>
 <td></td>
 </tr>
 <tr>
 <td>Striatum</td>
-<td>720KK</td>
+<td>720 000 000</td>
 <td></td>
 </tr>
 <tr>
