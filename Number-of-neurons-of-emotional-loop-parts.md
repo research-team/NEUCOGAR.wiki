@@ -10,8 +10,8 @@
 <tbody>
 <tr>
 <td>Whole nervous system</td>
-<td>86000KK</td>
-<td>200KK</td>
+<td>86 000 000 000</td>
+<td>200 000 000</td>
 </tr>
 <tr>
 <td>Cerebral cortex</td>
