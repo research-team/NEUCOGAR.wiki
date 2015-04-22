@@ -51,7 +51,7 @@
 <tr>
 <td>GPe: globus pallidus external</td>
 <td>1 000 000 - 1 460 000</td>
-<td>46K</td>
+<td>46 000</td>
 </tr>
 <tr>
 <td>GPi: globus pallidus internal</td>
