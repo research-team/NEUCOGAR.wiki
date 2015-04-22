@@ -10,13 +10,13 @@
 <tbody>
 <tr>
 <td>Whole nervous system</td>
-<td>86 000 000 000</td>
-<td>200 000 000</td>
+<td>86bn</td>
+<td>200m</td>
 </tr>
 <tr>
 <td>Cerebral cortex</td>
-<td>19000KK - 23000KK</td>
-<td>15KK - 22KK</td>
+<td>19bn - 23bn</td>
+<td>15m - 22m</td>
 </tr>
 <tr>
 <td>Motor cortex</td>
