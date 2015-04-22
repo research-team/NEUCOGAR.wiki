@@ -30,17 +30,17 @@
 </tr>
 <tr>
 <td>STN: subthalamic nucleus</td>
-<td>560K - 870K</td>
+<td>560 000 - 870 000</td>
 <td>13 600</td>
 </tr>
 <tr>
 <td>SNc: substantia nigra compacta</td>
-<td>300K - 550K</td>
+<td>300 000 - 550 000</td>
 <td>7 200</td>
 </tr>
 <tr>
 <td>SNr: substantia nigra reticulata</td>
-<td>260K</td>
+<td>260 000</td>
 <td>26 300</td>
 </tr>
 <tr>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
 <td>GPi: globus pallidus internal</td>
-<td>310K - 350K</td>
+<td>310 000 - 350 000</td>
 <td>3 200</td>
 </tr>
 <tr>
