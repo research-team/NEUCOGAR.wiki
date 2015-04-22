@@ -26,7 +26,7 @@
 <tr>
 <td>Striatum</td>
 <td>720 000 000</td>
-<td></td>
+<td>690 000</td>
 </tr>
 <tr>
 <td>STN: subthalamic nucleus</td>
