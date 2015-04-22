@@ -10,37 +10,37 @@
 <tbody>
 <tr>
 <td>Whole nervous system</td>
-<td>86 000 000 000</td>
-<td>200 000 000</td>
+<td>86000KK</td>
+<td>200KK</td>
 </tr>
 <tr>
 <td>Cerebral cortex</td>
-<td>19 000 000 000 - 23 000 000 000</td>
-<td>15 000 000 - 22 000 000</td>
+<td>19000KK - 23000KK</td>
+<td>15KK - 22KK</td>
 </tr>
 <tr>
 <td>Motor cortex</td>
-<td>1 290 000 000</td>
+<td>1290KK</td>
 <td></td>
 </tr>
 <tr>
 <td>Striatum</td>
-<td>720 000 000</td>
+<td>720KK</td>
 <td></td>
 </tr>
 <tr>
 <td>STN: subthalamic nucleus</td>
-<td>560 000 - 870 000</td>
+<td>560K - 870K</td>
 <td>13 600</td>
 </tr>
 <tr>
 <td>SNc: substantia nigra compacta</td>
-<td>300 000 - 550 000</td>
+<td>300K - 550K</td>
 <td>7 200</td>
 </tr>
 <tr>
 <td>SNr: substantia nigra reticulata</td>
-<td>260 000</td>
+<td>260K</td>
 <td>26 300</td>
 </tr>
 <tr>
@@ -50,18 +50,18 @@
 </tr>
 <tr>
 <td>GPe: globus pallidus external</td>
-<td>1 000 000 - 1 460 000</td>
-<td>46 000</td>
+<td>1000K - 1460K</td>
+<td>46K</td>
 </tr>
 <tr>
 <td>GPi: globus pallidus internal</td>
-<td>310 000 - 350 000</td>
+<td>310K - 350K</td>
 <td>3 200</td>
 </tr>
 <tr>
 <td>Basal Ganglia</td>
 <td>?</td>
-<td>2 790 000</td>
+<td>2790K</td>
 </tr>
 </tbody>
 </table>
