@@ -50,7 +50,7 @@
 </tr>
 <tr>
 <td>GPe: globus pallidus external</td>
-<td>1000K - 1460K</td>
+<td>1 000 000 - 1 460 000</td>
 <td>46K</td>
 </tr>
 <tr>
@@ -61,7 +61,7 @@
 <tr>
 <td>Basal Ganglia</td>
 <td>?</td>
-<td>2790K</td>
+<td>2 790 000</td>
 </tr>
 </tbody>
 </table>
