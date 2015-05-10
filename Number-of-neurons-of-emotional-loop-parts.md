@@ -4,13 +4,15 @@
 <tr>
 <th>Emotional loop parts</th>
 <th>Human</th>
-<th>Rat</th>
+<th>Rat1</th>
+<th>Rat2</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Whole nervous system</td>
 <td>86 000 000 000</td>
+<td>200 000 000</td>
 <td>200 000 000</td>
 </tr>
 <tr>
