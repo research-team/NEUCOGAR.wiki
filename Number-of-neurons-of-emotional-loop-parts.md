@@ -64,6 +64,7 @@
 <td>GPi: globus pallidus internal</td>
 <td>310 000 - 350 000</td>
 <td>3 200</td>
+<td>12 600 (+-700)</td
 </tr>
 <tr>
 <td>Basal Ganglia</td>
