@@ -12,7 +12,7 @@
 <tr>
 <td>Whole nervous system</td>
 <td>86 000 000 000</td>
-<td>200 000 000</td>
+<td>200m</td>
 <td>200.13m (+-170 000)</td>
 </tr>
 <tr>
