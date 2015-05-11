@@ -13,7 +13,7 @@
 <td>Whole nervous system</td>
 <td>86 000 000 000</td>
 <td>200 000 000</td>
-<td>200 130 000(+-170 000)</td>
+<td>200.13m (+-170 000)</td>
 </tr>
 <tr>
 <td>Cerebral cortex</td>
@@ -29,7 +29,7 @@
 <td>Striatum</td>
 <td>720 000 000</td>
 <td>690 000</td>
-<td>2791000</td>
+<td>2 791 000</td>
 </tr>
 <tr>
 <td>STN: subthalamic nucleus</td>
