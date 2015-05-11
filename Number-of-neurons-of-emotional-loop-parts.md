@@ -13,7 +13,7 @@
 <td>Whole nervous system</td>
 <td>86 000 000 000</td>
 <td>200 000 000</td>
-<td>200 000 000</td>
+<td>200 130 000(+-170 000)</td>
 </tr>
 <tr>
 <td>Cerebral cortex</td>
@@ -29,21 +29,25 @@
 <td>Striatum</td>
 <td>720 000 000</td>
 <td>690 000</td>
+<td>2791000</td>
 </tr>
 <tr>
 <td>STN: subthalamic nucleus</td>
 <td>560 000 - 870 000</td>
 <td>13 600</td>
+<td>22 700 (+-1 300)</td>
 </tr>
 <tr>
 <td>SNc: substantia nigra compacta</td>
 <td>300 000 - 550 000</td>
 <td>7 200</td>
+<td> 12 700 (+-1 000)</td>
 </tr>
 <tr>
 <td>SNr: substantia nigra reticulata</td>
 <td>260 000</td>
 <td>26 300</td>
+<td>47 200 (+-5 000)</td>
 </tr>
 <tr>
 <td>Thalamus</td>
