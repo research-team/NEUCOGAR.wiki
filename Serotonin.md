@@ -1,4 +1,4 @@
-<h4> Serotonin (pleasure hormones) - a chemical substance, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. </h4>
+<h5> Serotonin (pleasure hormones) - a chemical substance, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. </h5>
 
 <p align="center"> <a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/">
 Serotonin pathway video </a></p>
