@@ -2,7 +2,7 @@
 Serotonin pathway video </a></p>
 
 
-<strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. Serotonin that is used inside the brain must be produced within it. Scientists found out that decreasing of serotonin effects on the onset of depression. 
+<strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. Serotonin cannot cross the blood-brain barrier, therefore, serotonin that is used inside the brain must be produced within it. Scientists found out that decreasing of serotonin effects on the onset of depression. 
 
 An association has been made between depression and serotonin. Scientists remain unsure whether decreased levels of serotonin contribute to depression or depression causes a decrease in serotonin levels.
 <strong> Serotonin pathway </strong> 
@@ -19,4 +19,5 @@ A serotonin modulator and stimulator (SMS), sometimes referred to more simply as
 <li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wikipedia page </a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_antagonist_and_reuptake_inhibitor"> Serotonin antagonist and reuptake inhibitor Wikipedia page </a></li>
+<li><a href="http://www.medicalnewstoday.com/articles/232248.php"> Serotonin: What is serotonin and what does it do? </a></li>
 </ol>
