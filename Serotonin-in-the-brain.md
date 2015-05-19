@@ -2,9 +2,8 @@
 Serotonin pathway video </a></p>
 
 
-<strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. Serotonin cannot cross the blood-brain barrier, therefore, serotonin that is used inside the brain must be produced within it. Scientists found out that decreasing of serotonin effects on the onset of depression. 
-
-An association has been made between depression and serotonin. Scientists remain unsure whether decreased levels of serotonin contribute to depression or depression causes a decrease in serotonin levels.
+<strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior, sexual desire and cognitive reasoning. Serotonin cannot cross the blood-brain barrier, therefore, serotonin that is used inside the brain must be produced within it. 
+Scientists found out that decreasing of serotonin effects on the onset of depression. An association has been made between depression and serotonin. Scientists remain unsure whether decreased levels of serotonin contribute to depression or depression causes a decrease in serotonin levels.
 
 <strong> Serotonin pathway </strong> 
 
