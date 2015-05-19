@@ -14,7 +14,12 @@ Serotonin pathways are pathways that help to regulate mood control.
 
 <strong> Serotonin modulator </strong>
 
-A serotonin modulator and stimulator (SMS), sometimes referred to more simply as a serotonin modulator, also known as serotonin partial agonist/reuptake inhibitor (SPARI) is a type of drug with a multimodal action specific to the serotonin neurotransmitter system. To be precise, SMSs simultaneously modulate one or more serotonin receptors and inhibit the reuptake of serotonin. Serotonin antagonist and reuptake inhibitors (SARIs) are a class of drugs used mainly as antidepressants, but also as anxiolytics and hypnotics. Selective serotonin reuptake inhibitors can affect the level of serotonin in the body. Serotonin is created by a biochemical conversion process which combines tryptophan, a component of proteins, with tryptophan hydroxylase, a chemical reactor.
+A serotonin modulator and stimulator (SMS), sometimes referred to more simply as a serotonin modulator, also known as serotonin partial agonist/reuptake inhibitor (SPARI) is a type of drug with a multimodal action specific to the serotonin neurotransmitter system. To be precise, SMSs simultaneously modulate one or more serotonin receptors and inhibit the reuptake of serotonin. Serotonin antagonist and reuptake inhibitors (SARIs) are a class of drugs used mainly as antidepressants, but also as anxiolytics and hypnotics. Selective serotonin reuptake inhibitors can affect the level of serotonin in the body. Serotonin is created by a biochemical conversion process which combines tryptophan, a component of proteins, with tryptophan hydroxylase, a chemical reactor. Serotonin is manufactured in the brain and the intestines.
+
+<strong> Serotonin as a neurotransmitter </strong>
+
+Serotonin is widely believed to play a key role in the central nervous system, as well as in the general functioning of the body and in particular the GI tract. Studies have found links between serotonin and bone metabolism, breast milk production, liver regeneration and cell division.
+
 
 <strong> References </strong>
 <ol>
