@@ -11,10 +11,11 @@ Serotonin pathways are pathways that help to regulate mood control.
 
 <strong> Source component of serotonin modulation </strong>
 
-A serotonin modulator and stimulator (SMS), sometimes referred to more simply as a serotonin modulator, also known as serotonin partial agonist/reuptake inhibitor (SPARI) is a type of drug with a multimodal action specific to the serotonin neurotransmitter system. To be precise, SMSs simultaneously modulate one or more serotonin receptors and inhibit the reuptake of serotonin.
+A serotonin modulator and stimulator (SMS), sometimes referred to more simply as a serotonin modulator, also known as serotonin partial agonist/reuptake inhibitor (SPARI) is a type of drug with a multimodal action specific to the serotonin neurotransmitter system. To be precise, SMSs simultaneously modulate one or more serotonin receptors and inhibit the reuptake of serotonin. Serotonin antagonist and reuptake inhibitors (SARIs) are a class of drugs used mainly as antidepressants, but also as anxiolytics and hypnotics. 
 
 <strong> References </strong>
 <ol>
 <li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wikipedia page </a></li>
+<li><a href="http://en.wikipedia.org/wiki/Serotonin_antagonist_and_reuptake_inhibitor"> Serotonin antagonist and reuptake inhibitor Wikipedia page </a></li>
 </ol>
