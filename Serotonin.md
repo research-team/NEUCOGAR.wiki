@@ -15,6 +15,6 @@ A serotonin modulator and stimulator (SMS), sometimes referred to more simply as
 
 <strong> References </strong>
 <ol>
-<li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression? web page</a></li>
-<li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wiki page </a></li>
+<li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wikipedia page </a></li>
 </ol>
