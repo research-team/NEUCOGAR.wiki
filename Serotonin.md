@@ -4,6 +4,7 @@ Serotonin pathway video </a></p>
 
 <strong> Serotonin (pleasure hormones) </strong> - a chemical substance, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning.
 
+<strong> Serotonin pathway </strong> 
 <p><a href="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67" target="_blank"><img src="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67"</a></p>
 
 Serotonin pathways are pathways that help to regulate mood control.
