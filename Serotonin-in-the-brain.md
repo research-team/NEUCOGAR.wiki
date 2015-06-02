@@ -19,14 +19,14 @@ Also serotonin influences on sleep. When the level of serotonin is decreasing we
 
 <p><a href="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67" target="_blank"><img src="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67"</a></p>
 
-In the brain serotonin is produced in the upper raphe nuclei and in the caudal raphe nuclei and then travels along the serotonins pathway to other parts of the brain and spinal cord. The Limbic system is subdivision of the cortex, it is a network of the neuron clusters connected by neurotransmitter pathways. It plays a role in behavior, physiologic changes and emotions. A decrease of the availability of the serotonin to the amygdala (the emotional saddler of the brain) can class sadness, a decrease libido and a general lack of motivation.
-Because serotonin also modulates NE  secretion, reduce levels are associated  with anxiety disorders. The efficacy of novel antidepressants and SSRI in the treatment of co-occurring mood and anxiety disorders, lie in their ability to modulate serotonin and NE. Deficit if serotonin in the Hypothalamus can influence to the appetite, so person can get an anorexia, or hyperphagia. The Pituitary Gland can react to a decrease of serotonin by releasing an excess of pituitary hormones and the result is gastric distress, menstrual irregularities and sleep disturbances [5].
-
-
 
 
 <p align="center"> <a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/">
 Serotonin pathway video </a></p>
+
+
+In the brain serotonin is produced in the upper raphe nuclei and in the caudal raphe nuclei and then travels along the serotonins pathway to other parts of the brain and spinal cord. The Limbic system is subdivision of the cortex, it is a network of the neuron clusters connected by neurotransmitter pathways. It plays a role in behavior, physiologic changes and emotions. A decrease of the availability of the serotonin to the amygdala (the emotional saddler of the brain) can class sadness, a decrease libido and a general lack of motivation.
+Because serotonin also modulates NE  secretion, reduce levels are associated  with anxiety disorders. The efficacy of novel antidepressants and SSRI in the treatment of co-occurring mood and anxiety disorders, lie in their ability to modulate serotonin and NE. Deficit if serotonin in the Hypothalamus can influence to the appetite, so person can get an anorexia, or hyperphagia. The Pituitary Gland can react to a decrease of serotonin by releasing an excess of pituitary hormones and the result is gastric distress, menstrual irregularities and sleep disturbances. [5]
 
 
 
