@@ -11,13 +11,20 @@ It's usually to think that serotonin influences on mood, but it's important to k
 <li>
 <strong>Sleep</strong>
 
-Also, it is should be mentioned that serotonin influences on sleep. When the level of serotonin is decreasing we go to sleep. When we sleep and have a dream, the level of serotonin is growing.
+Also serotonin influences on sleep. When the level of serotonin is decreasing we go to sleep. When we sleep and have a dream, the level of serotonin is growing. In nighttime hormone melatonin is synthesized in the pineal gland from serotonin. Melatonin regulates the activity of the endocrine system, blood pressure, frequency of sleep and etc.
 </li>
 
 
 <strong> Serotonin pathway </strong> 
 
 <p><a href="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67" target="_blank"><img src="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67"</a></p>
+
+In the brain serotonin is produced in the upper raphe nuclei and in the caudal raphe nuclei and then travels along the serotonins pathway to other parts of the brain and spinal cord. 
+The Limbic system is subdivision of the cortex, it is a network of the neuron clusters connected by neurotransmitter pathways. It plays a role in behavior, physiologic changes and emotions. A decrease of the availability of the serotonin to the amygdala (the emotional saddler of the brain) can class sadness, a decrease libido and a general lack of motivation.
+Because serotonin also modulates NE  secretion, reduce levels are associated  with anxiety disorders. The efficacy of novel antidepressants and SSRI in the treatment of co-occurring mood and anxiety disorders, lie in their ability to modulate serotonin and NE.
+Deficit if serotonin in the Hypothalamus can influence to the appetite, so person can get an anorexia, or hyperphagia.
+The Pituitary Gland can react to a decrease of serotonin by releasing an excess of pituitary hormones and the result is gastric distress, menstrual irregularities and sleep disturbances 
+
 
 
 
@@ -30,8 +37,10 @@ Serotonin pathway video </a></p>
 
 <strong> References </strong>
 <ol>
+Serotonin pathway and the Limbic System
 <li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wikipedia page </a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_antagonist_and_reuptake_inhibitor"> Serotonin antagonist and reuptake inhibitor Wikipedia page </a></li>
 <li><a href="http://www.medicalnewstoday.com/articles/232248.php"> Serotonin: What is serotonin and what does it do? </a></li>
+<li><a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/">Serotonin pathway and the Limbic System</a></li>
 </ol>
