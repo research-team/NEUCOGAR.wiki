@@ -66,8 +66,13 @@ Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through her
 E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep.
 
+<strong> Glossary </strong>
 
 
+<strong> Conclusion </strong>
+
+
+Apart from cortex and brainstem serotonergic neurons are concentrated in some subcortical structures: the caudate nucleus, the nucleus shell lentil, front and medial nucleus thalamus, midbrain, olfactory brain and a number of structures associated with the reticular activating system in the cerebral cortex, amygdala and hypothalamus. In the cortex of the limbic region quantity of serotonin significantly greater than in the neocortex.
 
 
 <strong> References </strong>
