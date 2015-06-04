@@ -1,6 +1,8 @@
 
 <strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. 
 
+· Serotonin - plays the role of neurotransmitter in the CNS. Serotonergic neurons are grouped in the brainstem: in the pons and in the cores of the joint. Descending projections go to the spinal cord from the bridge, raphe nuclei neurons give ascending projection to the cerebellum, to the limbic system, to basal ganglia, to cortex. At the same time, the neurons of the dorsal and medial raphe nuclei give axons, which differ morphologically electrophysiologically, target of innervation and sensitivity to certain neurotoxic agents, such as, methamphetamine.
+
 <strong> Serotonin functions </strong>
 
 Serotonin is widely believed to play a key role in the central nervous system, as well as in the general functioning of the body and in particular the GI tract. But, it is should be mentioned, that serotonin cannot cross the blood-brain barrier, therefore, serotonin that is used inside the brain must be produced within it. Studies have found links between serotonin and bone metabolism, breast milk production, liver regeneration and cell division.
@@ -64,7 +66,7 @@ D. Raphe to hypothalamus and thalamus:
 Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through here.
 
 E. Raphe to suprachiasmatic nucleus:
-Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep.
+Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
 
 <strong> Glossary </strong>
 
