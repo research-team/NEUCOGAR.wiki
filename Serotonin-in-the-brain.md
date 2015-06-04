@@ -7,7 +7,7 @@ Serotonin is widely believed to play a key role in the central nervous system, a
 <li>
 <strong>Mood</strong>
 
-It's usually to think that serotonin influences on mood, but it's important to know that there are also dopamine, norepinephrine, GABA. All of them are important for different aspects of mood. Anyway, it is obvious that serotonin pathways are pathways that help to regulate mood control. An association has been made between depression and serotonin. Scientists found out that decreasing of serotonin effects on the onset of depression.</li>
+It is usually to think that serotonin influences on mood, but it's important to know that there are also dopamine, norepinephrine, GABA. All of them are important for different aspects of mood. Anyway, it is obvious that serotonin pathways are pathways that help to regulate mood control. An association has been made between depression and serotonin. Scientists found out that decreasing of serotonin effects on the onset of depression.</li>
 <li>
 <strong>Sleep</strong>
 
@@ -27,25 +27,25 @@ Serotonin pathway video </a></p>
 
 Serotonin is used throughout the body in multiple physiological roles, and just 2% of serotonin used in CNS.
 In the brain serotonin is produced in the upper raphe nuclei and in the caudal raphe nuclei and then travels along the serotonins pathway to other parts of the brain and spinal cord. The Limbic system is subdivision of the cortex, it is a network of the neuron clusters connected by neurotransmitter pathways. It plays a role in behavior, physiologic changes and emotions. A decrease of the availability of the serotonin to the amygdala (the emotional saddler of the brain) can class sadness, a decrease libido and a general lack of motivation.
-Because serotonin also modulates NE  secretion, reduce levels are associated  with anxiety disorders. The efficacy of novel antidepressants and SSRI in the treatment of co-occurring mood and anxiety disorders, lie in their ability to modulate serotonin and NE. Deficit if serotonin in the Hypothalamus can influence to the appetite, so person can get an anorexia, or hyperphagia. The Pituitary Gland can react to a decrease of serotonin by releasing an excess of pituitary hormones and the result is gastric distress, menstrual irregularities and sleep disturbances. [5]
+Because serotonin also modulates NE  secretion, reduce levels are associated  with anxiety disorders. The efficacy of novel antidepressants and SSRI in the treatment of co-occurring mood and anxiety disorders, lie in their ability to modulate serotonin and NE. Deficit of serotonin in the Hypothalamus can influence to the appetite, so person can get an anorexia, or hyperphagia. The Pituitary Gland can react to a decrease of serotonin by releasing an excess of pituitary hormones and the result is gastric distress, menstrual irregularities and sleep disturbances. [5]
 
-Serotonin is released as neurotransmitter but also released non-synoptically through some axon terminals. Neurotransmitter pathways can be consolidated into 3 major paths. All paths emerge from same set of neurons in the Raphe region of the brainstem, a group of nuclei along midline of midbrain,pons and medulla.
+Serotonin is released as neurotransmitter but also released non-synoptically through some axon terminals. Neurotransmitter pathways can be consolidated into 3 major paths. All paths emerge from same set of neurons in the Raphe region of the brainstem, a group of nuclei along midline of midbrain, pons and medulla.
 
 1. <u>Caudal pathway</u> (from Raphe nuclei to medulla and spinal cord):
 
-- Uses mainly 5HT1 receptors " slow excitation”.
-- Causes contraction or uterine muscles cramps.
-- Causes some contraction of blood vessel walls" blood pressure”.
-- Causes mild motor neuron excitation.
-- Stimulates release of endorphins that then inhibit pain messages.
+- Uses mainly 5HT1 receptors "slow excitation”;
+- Causes contraction or uterine muscles cramps;
+- Causes some contraction of blood vessel walls" blood pressure”;
+- Causes mild motor neuron excitation.;
+- Stimulates release of endorphins that then inhibit pain messages.;
 - 5HT3 receptors in area postrema trigger vomiting.
 
 2. <u>Middle pathway</u> (from Raphe neurons to cerebral cortex and basal ganglia):
 
-- Goes to cortex along with NE axons.
-- Goes to basal ganglia along with DA & ACh neurons.
-- 5HT2 “slow excitation” receptors.
-- Serotonin induces positive mood and affect cortex.
+- Goes to cortex along with NE axons.;
+- Goes to basal ganglia along with DA & ACh neurons;
+- 5HT2 “slow excitation” receptors;
+- Serotonin induces positive mood and affect cortex;
 - “This is the system where SSRIs work by inhibiting the transporter protein necessary for serotonin reuptake”.
 
 3. <u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
@@ -55,7 +55,7 @@ A. Raphe nuclei within:
 within Raphe,there are autoreceptors(5HT1-self inhibit)
 
 B. Raphe to sensory cortex:
-Sensory cortex-particularly visual perception-5HT2 relevant to hallucinogens(LSD,psilocybin mushrooms)
+Sensory cortex-particularly visual perception-5HT2 relevant to hallucinogens (LSD, psilocybin mushrooms)
 
 C. Raphe to limbic system:
 Limbic system “Pleasure & anxiety” slow inhibition at 5HT1 receptors.
@@ -64,7 +64,7 @@ D. Raphe to hypothalamus and thalamus:
 Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through here.
 
 E. Raphe to suprachiasmatic nucleus:
-Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA,inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep.
+Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep.
 
 
 
@@ -72,7 +72,6 @@ E. Raphe to suprachiasmatic nucleus:
 
 <strong> References </strong>
 <ol>
-Serotonin pathway and the Limbic System
 <li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wikipedia page </a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_antagonist_and_reuptake_inhibitor"> Serotonin antagonist and reuptake inhibitor Wikipedia page </a></li>
