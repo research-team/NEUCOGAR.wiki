@@ -1,7 +1,6 @@
 
 <strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. 
 
-· Serotonin - plays the role of neurotransmitter in the CNS. Serotonergic neurons are grouped in the brainstem: in the pons and in the cores of the joint. Descending projections go to the spinal cord from the bridge, raphe nuclei neurons give ascending projection to the cerebellum, to the limbic system, to basal ganglia, to cortex. At the same time, the neurons of the dorsal and medial raphe nuclei give axons, which differ morphologically electrophysiologically, target of innervation and sensitivity to certain neurotoxic agents, such as, methamphetamine.
 
 <strong> Serotonin functions </strong>
 
@@ -18,6 +17,9 @@ Also serotonin influences on sleep. When the level of serotonin is decreasing we
 
 
 <strong> Serotonin pathway </strong> 
+
+
+· Serotonin - plays the role of neurotransmitter in the CNS. Serotonergic neurons are grouped in the brainstem: in the pons and in the cores of the joint. Descending projections go to the spinal cord from the bridge, raphe nuclei neurons give ascending projection to the cerebellum, to the limbic system, to basal ganglia, to cortex. At the same time, the neurons of the dorsal and medial raphe nuclei give axons, which differ morphologically electrophysiologically, target of innervation and sensitivity to certain neurotoxic agents, such as, methamphetamine.
 
 <p><a href="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67" target="_blank"><img src="https://camo.githubusercontent.com/d3b25bf4ee477c6a7e89d8b6321a5c299683d53f/687474703a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f656e2f382f38382f446f70616d696e6573657261746f6e696e2e706e67"</a></p>
 
