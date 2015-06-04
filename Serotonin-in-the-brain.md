@@ -31,7 +31,7 @@ Because serotonin also modulates NE  secretion, reduce levels are associated  wi
 
 Serotonin is released as neurotransmitter but also released non-synoptically through some axon terminals. Neurotransmitter pathways can be consolidated into 3 major paths. All paths emerge from same set of neurons in the Raphe region of the brainstem, a group of nuclei along midline of midbrain, pons and medulla.
 
-1. <u>Caudal pathway</u> (from Raphe nuclei to medulla and spinal cord):
+<u>Caudal pathway</u> (from Raphe nuclei to medulla and spinal cord):
 
 - Uses mainly 5HT1 receptors "slow excitation”;
 - Causes contraction or uterine muscles cramps;
@@ -40,7 +40,7 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - Stimulates release of endorphins that then inhibit pain messages.;
 - 5HT3 receptors in area postrema trigger vomiting.
 
-2. <u>Middle pathway</u> (from Raphe neurons to cerebral cortex and basal ganglia):
+<u>Middle pathway</u> (from Raphe neurons to cerebral cortex and basal ganglia):
 
 - Goes to cortex along with NE axons.;
 - Goes to basal ganglia along with DA & ACh neurons;
@@ -48,7 +48,7 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - Serotonin induces positive mood and affect cortex;
 - “This is the system where SSRIs work by inhibiting the transporter protein necessary for serotonin reuptake”.
 
-3. <u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
+<u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
 Uses 5HT1 “slow inhibition” &5HT2 “slow excitation”
 
 A. Raphe nuclei within:
@@ -70,6 +70,7 @@ E. Raphe to suprachiasmatic nucleus:
 
 
 <strong> Conclusion </strong>
+
 
 
 Apart from cortex and brainstem serotonergic neurons are concentrated in some subcortical structures: the caudate nucleus, the nucleus shell lentil, front and medial nucleus thalamus, midbrain, olfactory brain and a number of structures associated with the reticular activating system in the cerebral cortex, amygdala and hypothalamus. In the cortex of the limbic region quantity of serotonin significantly greater than in the neocortex.
