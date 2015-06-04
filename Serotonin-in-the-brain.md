@@ -71,10 +71,12 @@ E. Raphe to suprachiasmatic nucleus:
 
 
 <strong> References </strong>
+
 <ol>
 <li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_modulator_and_stimulator"> Serotonin modulator and stimulator Wikipedia page </a></li>
 <li><a href="http://en.wikipedia.org/wiki/Serotonin_antagonist_and_reuptake_inhibitor"> Serotonin antagonist and reuptake inhibitor Wikipedia page </a></li>
 <li><a href="http://www.medicalnewstoday.com/articles/232248.php"> Serotonin: What is serotonin and what does it do? </a></li>
-<li><a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/">Serotonin pathway and the Limbic System</a></li>
+<li><a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/"> Serotonin pathway and the Limbic System</a></li>
+<li><a href="http://www.philadelphia.edu.jo/academics/htwaij/uploads/Serotonin.ppt"> Serotonin </a></li>
 </ol>
