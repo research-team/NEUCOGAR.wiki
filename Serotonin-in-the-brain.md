@@ -14,6 +14,10 @@ ________________________________________________________________________________
 </thead>
 <tbody>
 <tr>
+<td>5SSRI</td>
+<td>Selective serotonin re-uptake inhibitors or serotonin-specific reuptake inhibitors are a class of compounds typically used as antidepressants in the treatment of major depressive disorder and anxiety disorders.</td>
+</tr>
+<tr>
 <td>5-HT1 receptors</td>
 <td>The 5-HT1 receptors are a subfamily w 2 of 5-HT receptors that bind the endogenous neurotransmitter serotonin (5-hydroxytryptamine, 5-HT). 5-HT1 receptors could be presynaptic and postsynaptic. 
 (5-HT1 receptors inhibit adenylate cyclase).</td>
