@@ -75,4 +75,51 @@
 </table>
 
 
+<strong> References </strong>
 
+<ol>
+<li><a href="http://www.bio.davidson.edu/Courses/genomics/2003/mccord/5-HTT.html">5-HTT: The Gene for Susceptibility to Depression?</a></li>
+@article{rat_brain1,
+author = {Oorschot, Dorothy E.},
+file = {:home/ildar/Documents/ITIS/Diploma-ITIS/material/Oorschot 2013\_Basal Ganglia 3,19-24.pdf:pdf},
+journal = {Elsevier},
+title = {{The percentage of interneurons in the dorsal striatum of the rat, cat, monkey and human: A critique of the evidence}},
+year = {2012}
+}
+@article{rat_brain2,
+author = {OOKSCHOT, DOROTHY E.},
+journal = {COMPAKATIVE NEUROLOGY},
+pages = {580--599},
+title = {{Total Number of Neurons in the Neostriatal, Pallidal, Subthalamic, and Substantia Nigral Nuclei of the Rat Basal Ganglia: A Stereological Study Using the Cavalieri and Optical Disector Methods}},
+volume = {599},
+year = {1996}
+}
+@article{rat_brain3,
+author = {Herculano-Houzel, Suzana and Lent, Roberto},
+doi = {10.1523/JNEUROSCI.4526-04.2005},
+isbn = {0270-6474},
+issn = {0270-6474},
+journal = {The Journal of neuroscience : the official journal of the Society for Neuroscience},
+keywords = {cerebellum,cortex,evolution,glia,morphometry,neuron},
+number = {10},
+pages = {2518--2521},
+pmid = {15758160},
+title = {{Isotropic fractionator: a simple, rapid method for the quantification of total cell and neuron numbers in the brain.}},
+volume = {25},
+year = {2005}
+}
+@article{rat_brain4,
+author = {Hardman, Craig Denis and Henderson, Jasmine Monica and Finkelstein, David Isaac and Horne, Malcolm Kenneth and Paxinos, George and Halliday, Glenda Margaret},
+doi = {10.1002/cne.10165},
+isbn = {0021-9967 (Print)$\backslash$r0021-9967 (Linking)},
+issn = {00219967},
+journal = {Journal of Comparative Neurology},
+keywords = {Calcium binding proteins,Fractionator,Globus pallidus,Neuropeptides,Substantia nigra,Subthalamic nucleus},
+number = {3},
+pages = {238--255},
+pmid = {11920704},
+title = {{Comparison of the basal ganglia in rats, marmosets, macaques, baboons, and humans: Volume and neuronal number for the output, internal relay, and striatal modulating nuclei}},
+volume = {445},
+year = {2002}
+}
+</ol>
