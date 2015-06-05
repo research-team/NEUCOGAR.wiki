@@ -14,7 +14,7 @@ ________________________________________________________________________________
 </thead>
 <tbody>
 <tr>
-<td>5SSRI</td>
+<td>SSRI</td>
 <td>Selective serotonin re-uptake inhibitors or serotonin-specific reuptake inhibitors are a class of compounds typically used as antidepressants in the treatment of major depressive disorder and anxiety disorders.</td>
 </tr>
 <tr>
