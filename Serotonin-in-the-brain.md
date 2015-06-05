@@ -19,12 +19,12 @@
 <tr>
 <td>5-HT1 receptors</td>
 <td>The 5-HT1 receptors are a subfamily w 2 of 5-HT receptors that bind the endogenous neurotransmitter serotonin (5-hydroxytryptamine, 5-HT). 5-HT1 receptors could be presynaptic and postsynaptic. 
-(5-HT1 receptors inhibit adenylate cyclase).
-</td>
+(5-HT1 receptors inhibit adenylate cyclase).</td>
+</tr>
+<tr>
 <td>5-HT2 receptors</td>
 <td>The 5-HT2 receptors are a subfamily of 5-HT receptors that bind the endogenous neurotransmitter serotonin (5-hydroxytryptamine, 5-HT). 5-HT1 receptors could be just postsynaptic. 
-(Activates the inositol triphosphate).
-</td>
+(Activates the inositol triphosphate).</td>
 </tr>
 </tbody>
 </table>
