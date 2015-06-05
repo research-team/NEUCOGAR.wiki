@@ -79,6 +79,8 @@ Serotonin is used throughout the body in multiple physiological roles, and just 
 In the brain serotonin is produced in the upper raphe nuclei and in the caudal raphe nuclei and then travels along the serotonins pathway to other parts of the brain and spinal cord. The Limbic system is subdivision of the cortex, it is a network of the neuron clusters connected by neurotransmitter pathways. It plays a role in behavior, physiologic changes and emotions. A decrease of the availability of the serotonin to the amygdala (the emotional saddler of the brain) can class sadness, a decrease libido and a general lack of motivation.
 Because serotonin also modulates NE  secretion, reduce levels are associated  with anxiety disorders. The efficacy of novel antidepressants and SSRI in the treatment of co-occurring mood and anxiety disorders, lie in their ability to modulate serotonin and NE. Deficit of serotonin in the Hypothalamus can influence to the appetite, so person can get an anorexia, or hyperphagia. The Pituitary Gland can react to a decrease of serotonin by releasing an excess of pituitary hormones and the result is gastric distress, menstrual irregularities and sleep disturbances. [5]
 
+______________________________________________________
+
 Serotonin is released as neurotransmitter but also released non-synoptically through some axon terminals. Neurotransmitter pathways can be consolidated into 3 major paths. All paths emerge from same set of neurons in the Raphe region of the brainstem, a group of nuclei along midline of midbrain, pons and medulla.
 
 <u>Caudal pathway</u> (from Raphe nuclei to medulla and spinal cord):
@@ -89,7 +91,7 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - Causes mild motor neuron excitation.;
 - Stimulates release of endorphins that then inhibit pain messages.;
 - 5HT3 receptors in area postrema trigger vomiting.
-
+___________________________
 <u>Middle pathway</u> (from Raphe neurons to cerebral cortex and basal ganglia):
 
 - Goes to cortex along with NE axons.;
@@ -97,7 +99,7 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - 5HT2 “slow excitation” receptors;
 - Serotonin induces positive mood and affect cortex;
 - “This is the system where SSRIs work by inhibiting the transporter protein necessary for serotonin reuptake”.
-
+___________________________
 <u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
 Uses 5HT1 “slow inhibition” &5HT2 “slow excitation”
 
