@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td>Basal Ganglia</td>
-<td>?</td>
+<td></td>
 <td>2.79m</td>
 </tr>
 </tbody>
