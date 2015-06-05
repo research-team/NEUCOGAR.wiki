@@ -100,7 +100,6 @@ ___________________________
 - 5HT2 “slow excitation” receptors;
 - Serotonin induces positive mood and affect cortex;
 - “This is the system where SSRIs work by inhibiting the transporter protein necessary for serotonin reuptake”.
-
 ___________________________
 
 <u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
