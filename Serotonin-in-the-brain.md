@@ -104,10 +104,12 @@ Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through her
 
 E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
+__________________________________________________________________________________________________________________
 
 <p><a href="http://www.frontiersin.org/files/Articles/46737/fnint-07-00041-r2/image_t/fnint-07-00041-g001.gif"><img src="http://www.frontiersin.org/files/Articles/46737/fnint-07-00041-r2/image_t/fnint-07-00041-g001.gif"</a></p>
 
 <strong> The influence of the DRN on the direct and indirect pathways  </strong>
+
 Dopaminergic neurons of the SNc inhibit the indirect pathway and stimulate the direct pathway from the cortex to the thalamus. Serotonin from the DRN projections to the striatum increase DA release and projections from the cortex inhibit DRN firing. The details of basal ganglia BG circuitry in the direct and indirect pathways is omitted. References for the influences are given in the text. There are many descending projections to the DRN; nucleus X represents one of these that may excite or inhibit the DRN.
 
 
@@ -128,4 +130,5 @@ Apart from cortex and brainstem serotonergic neurons are concentrated in some su
 <li><a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/"> Serotonin pathway and the Limbic System</a></li>
 <li><a href="http://www.philadelphia.edu.jo/academics/htwaij/uploads/Serotonin.ppt"> Serotonin </a></li>
 <li><a href="https://www.cnsforum.com/educationalresources/imagebank/neurochemical_pathways/neuro_path_sn_dpn"> The serotonin pathways in depression </a></li>
+<li><a href="http://journal.frontiersin.org/article/10.3389/fnint.2013.00041/full"> Computational studies of the role of serotonin in the basal ganglia </a></li>
 </ol>
