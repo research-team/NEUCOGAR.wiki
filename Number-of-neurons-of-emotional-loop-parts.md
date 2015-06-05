@@ -92,7 +92,7 @@ Society for Neuroscience 25.10 (2005), pp. 2518–2521. issn: 0270-6474. doi:
 [3] DOROTHY E. OOKSCHOT. “Total Number of Neurons in the Neostriatal,
 Pallidal, Subthalamic, and Substantia Nigral Nuclei of the Rat Basal
 Ganglia: A Stereological Study Using the Cavalieri and Optical Disector
-Methods”. In: COMPAKATIVE NEUROLOGY 599 (1996), pp. 580–599.
+Methods”. In: COMPARATIVE NEUROLOGY 599 (1996), pp. 580–599.
 
 [4] Dorothy E. Oorschot. “The percentage of interneurons in the dorsal striatum
 of the rat, cat, monkey and human: A critique of the evidence”. In:
