@@ -26,6 +26,13 @@
 <td>The 5-HT2 receptors are a subfamily of 5-HT receptors that bind the endogenous neurotransmitter serotonin (5-hydroxytryptamine, 5-HT). 5-HT1 receptors could be just postsynaptic. 
 (Activates the inositol triphosphate).</td>
 </tr>
+<tr>
+<td>DRN</td>
+<td> Dorsal raphe nucleus. The dorsal raphe nucleus is located on the midline of the brainstem and is part of the raphe nucleus, consisting of the rostral and caudal subdivisions. 
+<li>
+The rostral aspect of the dorsal raphe is further divided into interfascicular, ventral, ventrolateral and dorsal subnuclei.</li>
+<li>The projections of the dorsal raphe have been found to vary topographically, and thus the subnuclei differ in their projections.</li></td>
+</tr>
 </tbody>
 </table>
 
@@ -110,7 +117,7 @@ ________________________________________________________________________________
 
 <strong> The influence of the DRN on the direct and indirect pathways  </strong>
 
-Dopaminergic neurons of the SNc inhibit the indirect pathway and stimulate the direct pathway from the cortex to the thalamus. Serotonin from the DRN projections to the striatum increase DA release and projections from the cortex inhibit DRN firing. The details of basal ganglia BG circuitry in the direct and indirect pathways is omitted. References for the influences are given in the text. There are many descending projections to the DRN; nucleus X represents one of these that may excite or inhibit the DRN.
+Dopaminergic neurons of the SNc inhibit the indirect pathway and stimulate the direct pathway from the cortex to the thalamus. Serotonin from the DRN projections to the striatum increase DA release and projections from the cortex inhibit DRN firing. The details of basal ganglia BG circuitry in the direct and indirect pathways is omitted. References for the influences are given in the text. There are many descending projections to the DRN; nucleus X represents one of these that may excite or inhibit the DRN. [8]
 
 
 <strong> Conclusion </strong>
