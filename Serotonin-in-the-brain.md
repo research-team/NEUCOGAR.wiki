@@ -45,19 +45,22 @@ ________________________________________________________________________________
 
 Serotonin is widely believed to play a key role in the central nervous system, as well as in the general functioning of the body and in particular the GI tract. But, it is should be mentioned, that serotonin cannot cross the blood-brain barrier, therefore, serotonin that is used inside the brain must be produced within it. Studies have found links between serotonin and bone metabolism, breast milk production, liver regeneration and cell division.
 <li>
-<strong>Mood</strong>
 
-It is usually to think that serotonin influences on mood, but it's important to know that there are also dopamine, norepinephrine, GABA. All of them are important for different aspects of mood. Anyway, it is obvious that serotonin pathways are pathways that help to regulate mood control. An association has been made between depression and serotonin. Scientists found out that decreasing of serotonin effects on the onset of depression.</li>
 <li>
 <strong>Sleep</strong>
 
-Also serotonin influences on sleep. When the level of serotonin is decreasing we go to sleep. When we sleep and have a dream, the level of serotonin is growing. In nighttime hormone melatonin is synthesized in the pineal gland from serotonin. Melatonin regulates the activity of the endocrine system, blood pressure, frequency of sleep and etc.
+Serotonin influences on sleep. When the level of serotonin is decreasing we go to sleep. When we sleep and have a dream, the level of serotonin is growing. In nighttime hormone melatonin is synthesized in the pineal gland from serotonin. Melatonin regulates the activity of the endocrine system, blood pressure, frequency of sleep and etc.
 </li>
+
+<strong>Mood</strong>
+
+It is usually to think that serotonin influences on mood, but it's important to know that there are also dopamine, norepinephrine, GABA. All of them are important for different aspects of mood. Anyway, it is obvious that serotonin pathways are pathways that help to regulate mood control. An association has been made between depression and serotonin. Scientists found out that decreasing of serotonin effects on the onset of depression.</li>
+
 
 <li>
 <strong>The serotonin pathways in depression</strong>
 
-Serotonin transmission from both the caudal raphe nuclei and rostal raphe nuclei is reduced in patients with depression compared with non-depressed controls. Increasing the levels of serotonin in these pathways, by reducing serotonin reuptake and hence increasing serotonin function, is one of the therapeutic approaches to treating depression.
+Serotonin transmission from both the caudal raphe nuclei and rostal raphe nuclei is reduced in patients with depression compared with non-depressed controls. Increasing the levels of serotonin in these pathways, by reducing serotonin reuptake and hence increasing serotonin function, is one of the therapeutic approaches to treating depression. [7]
 
 <p><a href="https://www.cnsforum.com/upload/imagebank/large/Neuro_path_SN_DPN.png" target="_blank"><img src="https://www.cnsforum.com/upload/imagebank/large/Neuro_path_SN_DPN.png"</a></p>
 </li>
@@ -132,7 +135,7 @@ ________________________________________________________________________________
 
 <strong> The influence of the DRN on the direct and indirect pathways  </strong>
 
-Dopaminergic neurons of the SNc inhibit the indirect pathway and stimulate the direct pathway from the cortex to the thalamus. Serotonin from the DRN projections to the striatum increase DA release and projections from the cortex inhibit DRN firing. The details of basal ganglia BG circuitry in the direct and indirect pathways is omitted. References for the influences are given in the text. There are many descending projections to the DRN; nucleus X represents one of these that may excite or inhibit the DRN. [8]
+Dopaminergic neurons of the SNc inhibit the indirect pathway and stimulate the direct pathway from the cortex to the thalamus. Serotonin from the DRN projections to the striatum increase DA release and projections from the cortex inhibit DRN firing. The details of basal ganglia circuitry in the direct and indirect pathways is omitted. References for the influences are given in the text. There are many descending projections to the DRN; nucleus X represents one of these that may excite or inhibit the DRN. [8]
 __________________________________________________________________________________________________________________
 
 
