@@ -16,6 +16,13 @@
 <td>Neurotransmitters</td>
 <td>biologically active chemicals, through which the electrical impulses transmission could be done from the nerve cell via the synaptic space between neurons, as well as, for example, from neurons to muscle tissue. A nerve impulse arriving at the presynaptic terminal, causes the release of neurotransmitter into the synaptic cleft.</td>
 </tr>
+<tr>
+<td>5-HT1 receptor</td>
+<td>The 5-HT1 receptors are a subfamily w 2 of 5-HT receptors that bind the endogenous neurotransmitter serotonin (5-hydroxytryptamine, 5-HT). 5-HT1 receptors could be presynaptic and postsynaptic. 
+
+(5-HT1 receptors inhibit adenylate cyclase).
+</td>
+</tr>
 </tbody>
 </table>
 
