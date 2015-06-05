@@ -43,6 +43,13 @@ It is usually to think that serotonin influences on mood, but it's important to 
 Also serotonin influences on sleep. When the level of serotonin is decreasing we go to sleep. When we sleep and have a dream, the level of serotonin is growing. In nighttime hormone melatonin is synthesized in the pineal gland from serotonin. Melatonin regulates the activity of the endocrine system, blood pressure, frequency of sleep and etc.
 </li>
 
+<li>
+<strong>The serotonin pathways in depression</strong>
+
+Serotonin transmission from both the caudal raphe nuclei and rostal raphe nuclei is reduced in patients with depression compared with non-depressed controls. Increasing the levels of serotonin in these pathways, by reducing serotonin reuptake and hence increasing serotonin function, is one of the therapeutic approaches to treating depression.
+
+<p><a href="https://www.cnsforum.com/upload/imagebank/large/Neuro_path_SN_DPN.png" target="_blank"><img src="https://www.cnsforum.com/upload/imagebank/large/Neuro_path_SN_DPN.png"</a></p>
+</li>
 
 <strong> Serotonin pathway </strong> 
 
@@ -99,12 +106,6 @@ E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
 
 
-<strong> Example </strong>
-
-<p><a href="http://neuronbank.org/wiki/images/2/2a/Ch13f2.gif" target="_blank"><img src="http://neuronbank.org/wiki/images/2/2a/Ch13f2.gif"</a></p>
-
-Schematic drawing depicting the location of the serotonergic cell body groups in a sagittal section of the rat central nervous system and their major projections. OT, olfactory tuberculum; Sept, septum; C. Put, nucleus caudate-putamen; G. Pal, globus pallidus; T, thalamus; H, habenula; S. Nigra, substantia nigra.
-
 
 <strong> Conclusion </strong>
 
@@ -122,5 +123,5 @@ Apart from cortex and brainstem serotonergic neurons are concentrated in some su
 <li><a href="http://www.medicalnewstoday.com/articles/232248.php"> Serotonin: What is serotonin and what does it do? </a></li>
 <li><a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/"> Serotonin pathway and the Limbic System</a></li>
 <li><a href="http://www.philadelphia.edu.jo/academics/htwaij/uploads/Serotonin.ppt"> Serotonin </a></li>
-<li><a href="http://neuronbank.org/wiki/index.php/Raphe_Nuclei"> Raphe Nuclei </a></li>
+<li><a href="https://www.cnsforum.com/educationalresources/imagebank/neurochemical_pathways/neuro_path_sn_dpn"> The serotonin pathways in depression </a></li>
 </ol>
