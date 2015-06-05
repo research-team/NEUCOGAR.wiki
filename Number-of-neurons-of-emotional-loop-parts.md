@@ -99,3 +99,5 @@ of the rat, cat, monkey and human: A critique of the evidence”. In:
 Elsevier (2012).
 
 [5] <a href="http://humbio.ru/humbio/physiology/001c0ace.htm"> Cortex: Introduction </a>
+
+[6] <a href="http://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons"> List of animals by number of neurons </a>
