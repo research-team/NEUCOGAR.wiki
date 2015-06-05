@@ -1,6 +1,24 @@
 
 <strong> Serotonin (pleasure hormones) </strong> - a chemical created by the human body, a hormone that acts as a neurotransmitter. It supports conversion of signals from one part of brain to the other. Serotonin is associated with psychological and physical activity: appetite, mood, libido, social behavior and cognitive reasoning. 
 
+<strong> Glossary </strong>
+
+
+<table>
+<thead>
+<tr>
+<th>Terms</th>
+<th>Definitions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Neurotransmitters</td>
+<td>biologically active chemicals through which the transmission of electrical impulses from the nerve cell via the synaptic space between neurons, as well as, for example, from neurons to muscle tissue. A nerve impulse arriving at the presynaptic terminal, causes the release of neurotransmitter into the synaptic cleft.</td>
+</tr>
+</tbody>
+</table>
+
 
 <strong> Serotonin functions </strong>
 
@@ -70,7 +88,7 @@ Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through her
 E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
 
-<strong> Glossary </strong>
+
 
 
 <strong> Conclusion </strong>
