@@ -91,6 +91,8 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - Causes mild motor neuron excitation.;
 - Stimulates release of endorphins that then inhibit pain messages.;
 - 5HT3 receptors in area postrema trigger vomiting.
+
+
 ___________________________
 
 <u>Middle pathway</u> (from Raphe neurons to cerebral cortex and basal ganglia):
@@ -100,6 +102,7 @@ ___________________________
 - 5HT2 “slow excitation” receptors;
 - Serotonin induces positive mood and affect cortex;
 - “This is the system where SSRIs work by inhibiting the transporter protein necessary for serotonin reuptake”.
+
 ___________________________
 
 <u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
