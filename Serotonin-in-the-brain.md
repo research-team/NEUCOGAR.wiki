@@ -99,6 +99,8 @@ E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
 
 
+<p><a href="http://neuronbank.org/wiki/images/2/2a/Ch13f2.gif" target="_blank"><img src="http://neuronbank.org/wiki/images/2/2a/Ch13f2.gif"</a></p>
+
 
 
 <strong> Conclusion </strong>
