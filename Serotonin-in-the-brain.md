@@ -14,7 +14,7 @@
 <tbody>
 <tr>
 <td>Neurotransmitters</td>
-<td>biologically active chemicals through which the transmission of electrical impulses from the nerve cell via the synaptic space between neurons, as well as, for example, from neurons to muscle tissue. A nerve impulse arriving at the presynaptic terminal, causes the release of neurotransmitter into the synaptic cleft.</td>
+<td>biologically active chemicals, through which the electrical impulses transmission could be done from the nerve cell via the synaptic space between neurons, as well as, for example, from neurons to muscle tissue. A nerve impulse arriving at the presynaptic terminal, causes the release of neurotransmitter into the synaptic cleft.</td>
 </tr>
 </tbody>
 </table>
