@@ -14,10 +14,6 @@ ________________________________________________________________________________
 </thead>
 <tbody>
 <tr>
-<td>Neurotransmitters</td>
-<td>Biologically active chemicals, through which the electrical impulses transmission could be done from the nerve cell via the synaptic space between neurons, as well as, for example, from neurons to muscle tissue. A nerve impulse arriving at the presynaptic terminal, causes the release of neurotransmitter into the synaptic cleft.</td>
-</tr>
-<tr>
 <td>5-HT1 receptors</td>
 <td>The 5-HT1 receptors are a subfamily w 2 of 5-HT receptors that bind the endogenous neurotransmitter serotonin (5-hydroxytryptamine, 5-HT). 5-HT1 receptors could be presynaptic and postsynaptic. 
 (5-HT1 receptors inhibit adenylate cyclase).</td>
@@ -34,8 +30,16 @@ ________________________________________________________________________________
 The rostral aspect of the dorsal raphe is further divided into interfascicular, ventral, ventrolateral and dorsal subnuclei.</li>
 <li>The projections of the dorsal raphe have been found to vary topographically, and thus the subnuclei differ in their projections.</li></td>
 </tr>
+<tr>
+<td>Neurotransmitters</td>
+<td>Biologically active chemicals, through which the electrical impulses transmission could be done from the nerve cell via the synaptic space between neurons, as well as, for example, from neurons to muscle tissue. A nerve impulse arriving at the presynaptic terminal, causes the release of neurotransmitter into the synaptic cleft.</td>
+</tr>
 </tbody>
 </table>
+
+<p><a href="http://www.ocduk.org/siteimages/OCD/neurotransmitter.jpg" target="_blank"><img src="http://www.ocduk.org/siteimages/OCD/neurotransmitter.jpg"</a></p>
+</li>
+
 
 __________________________________________________________________________________________________________________
 
