@@ -98,6 +98,24 @@ Methods”. In: COMPARATIVE NEUROLOGY 599 (1996), pp. 580–599.
 of the rat, cat, monkey and human: A critique of the evidence”. In:
 Elsevier (2012).
 
-[5] <a href="http://humbio.ru/humbio/physiology/001c0ace.htm"> Cortex: Introduction </a>
+[5] Karlsborg M. Pakkenberg B. Gredal O., Pakkenberg H. Unchanged total
+number of neurons in motor cortex and neocortex in amyotrophic lateral
+sclerosis: a stereological study. 2000.
 
-[6] <a href="http://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons"> List of animals by number of neurons </a>
+[6] Ole Ladefoged Hans Jorgen G. Gundersen Peter Arlien-Soborg Hennxng
+Pakkenberg Lise Korbo, Bente Pakkenberg. An efficient method for
+estimating the total number of neurons in rat brain cortex. Journal o[ Neurowtence
+Methods,, 1990.
+
+[7] W.M. Cowan J.C. Fentress, B.B. Stanfield. Observations on the Development
+of the Striatum in Mice and Rats. Anatomy and Embryology, 1981.
+
+[8] David Isaac Finkelstein, Malcolm Kenneth Horne, George Paxinos, Craig Denis Hardman, Jasmine Monica Henderson, Glenda Margaret Halliday. Comparison
+of the Basal Ganglia in Rats, Marmosets, Macaques, Baboons, and Humans:
+Volume and Neuronal Number for the Output, Internal Relay, and Striatal
+Modulating Nuclei. THE JOURNAL OF COMPARATIVE NEUROLOGY,
+2002.
+
+[9] <a href="http://humbio.ru/humbio/physiology/001c0ace.htm"> Cortex: Introduction </a>
+
+[10] <a href="http://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons"> List of animals by number of neurons </a>
