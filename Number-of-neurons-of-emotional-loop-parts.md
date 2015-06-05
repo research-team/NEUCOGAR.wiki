@@ -86,6 +86,7 @@ journal = {Elsevier},
 title = {{The percentage of interneurons in the dorsal striatum of the rat, cat, monkey and human: A critique of the evidence}},
 year = {2012}
 }
+
 @article{rat_brain2,
 author = {OOKSCHOT, DOROTHY E.},
 journal = {COMPAKATIVE NEUROLOGY},
@@ -94,6 +95,7 @@ title = {{Total Number of Neurons in the Neostriatal, Pallidal, Subthalamic, and
 volume = {599},
 year = {1996}
 }
+
 @article{rat_brain3,
 author = {Herculano-Houzel, Suzana and Lent, Roberto},
 doi = {10.1523/JNEUROSCI.4526-04.2005},
@@ -108,6 +110,7 @@ title = {{Isotropic fractionator: a simple, rapid method for the quantification 
 volume = {25},
 year = {2005}
 }
+
 @article{rat_brain4,
 author = {Hardman, Craig Denis and Henderson, Jasmine Monica and Finkelstein, David Isaac and Horne, Malcolm Kenneth and Paxinos, George and Halliday, Glenda Margaret},
 doi = {10.1002/cne.10165},
