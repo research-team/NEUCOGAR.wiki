@@ -99,8 +99,11 @@ E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
 
 
+<strong> Example </strong>
+
 <p><a href="http://neuronbank.org/wiki/images/2/2a/Ch13f2.gif" target="_blank"><img src="http://neuronbank.org/wiki/images/2/2a/Ch13f2.gif"</a></p>
 
+Schematic drawing depicting the location of the serotonergic cell body groups in a sagittal section of the rat central nervous system and their major projections. OT, olfactory tuberculum; Sept, septum; C. Put, nucleus caudate-putamen; G. Pal, globus pallidus; T, thalamus; H, habenula; S. Nigra, substantia nigra.
 
 
 <strong> Conclusion </strong>
@@ -119,4 +122,5 @@ Apart from cortex and brainstem serotonergic neurons are concentrated in some su
 <li><a href="http://www.medicalnewstoday.com/articles/232248.php"> Serotonin: What is serotonin and what does it do? </a></li>
 <li><a href="http://www.argosymedical.com/Nervous/samples/animations/Serotonin%20Pathways/"> Serotonin pathway and the Limbic System</a></li>
 <li><a href="http://www.philadelphia.edu.jo/academics/htwaij/uploads/Serotonin.ppt"> Serotonin </a></li>
+<li><a href="http://neuronbank.org/wiki/index.php/Raphe_Nuclei"> Raphe Nuclei </a></li>
 </ol>
