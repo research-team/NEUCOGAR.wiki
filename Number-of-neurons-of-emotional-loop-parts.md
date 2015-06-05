@@ -82,15 +82,18 @@ macaques, baboons, and humans: Volume and neuronal number
 for the output, internal relay, and striatal modulating nuclei”. In: Journal
 of Comparative Neurology 445.3 (2002), pp. 238–255. issn: 00219967. doi:
 10.1002/cne.10165.
+
 [2] Suzana Herculano-Houzel and Roberto Lent. “Isotropic fractionator: a simple,
 rapid method for the quantification of total cell and neuron numbers
 in the brain.” In: The Journal of neuroscience : the official journal of the
 Society for Neuroscience 25.10 (2005), pp. 2518–2521. issn: 0270-6474. doi:
 10.1523/JNEUROSCI.4526-04.2005.
+
 [3] DOROTHY E. OOKSCHOT. “Total Number of Neurons in the Neostriatal,
 Pallidal, Subthalamic, and Substantia Nigral Nuclei of the Rat Basal
 Ganglia: A Stereological Study Using the Cavalieri and Optical Disector
 Methods”. In: COMPAKATIVE NEUROLOGY 599 (1996), pp. 580–599.
+
 [4] Dorothy E. Oorschot. “The percentage of interneurons in the dorsal striatum
 of the rat, cat, monkey and human: A critique of the evidence”. In:
 Elsevier (2012).
