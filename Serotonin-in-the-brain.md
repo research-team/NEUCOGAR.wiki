@@ -43,6 +43,10 @@ The rostral aspect of the dorsal raphe is further divided into interfascicular, 
 
 <p><a href="http://www.ocduk.org/siteimages/OCD/neurotransmitter.jpg" target="_blank"><img src="http://www.ocduk.org/siteimages/OCD/neurotransmitter.jpg"</a></p>
 
+
+<p><a href="http://image.slidesharecdn.com/original-advancesintheartandscienceofdepression-120419192523-phpapp01/95/dr-shakirs-ctf-presentation-depression-treatment-34-728.jpg?cb=1334863687" target="_blank"><img src="http://image.slidesharecdn.com/original-advancesintheartandscienceofdepression-120419192523-phpapp01/95/dr-shakirs-ctf-presentation-depression-treatment-34-728.jpg?cb=1334863687"</a></p>
+
+
 __________________________________________________________________________________________________________________
 
 <strong> Serotonin functions </strong>
@@ -130,7 +134,7 @@ D. Raphe to hypothalamus and thalamus:
 Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through here.
 
 E. Raphe to suprachiasmatic nucleus:
-Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs.Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity.But other neurotransmitter are also important in sleep. [6]
+Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs. Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity. But other neurotransmitter are also important in sleep. [6]
 __________________________________________________________________________________________________________________
 
 <strong> Serotonin in Basal Ganglia  </strong>
