@@ -135,7 +135,7 @@ ________________________________________________________________________________
 
 <strong> Serotonin in Basal Ganglia  </strong>
 
-<p><a href="http://www.frontiersin.org/files/Articles/46737/fnint-07-00041-r2/image_t/fnint-07-00041-g001.gif"><img src="http://www.frontiersin.org/files/Articles/46737/fnint-07-00041-r2/image_t/fnint-07-00041-g001.gif"</a></p>
+<p><a href="https://pp.vk.me/c623428/v623428856/3537b/Xz0IKa9vryE.jpg"><img src="https://pp.vk.me/c623428/v623428856/3537b/Xz0IKa9vryE.jpg"</a></p>
 
 <strong> The influence of the DRN on the direct and indirect pathways  </strong>
 
