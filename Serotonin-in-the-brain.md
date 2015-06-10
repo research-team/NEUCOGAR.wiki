@@ -104,7 +104,7 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - Stimulates release of endorphins that then inhibit pain messages;
 - 5HT3 receptors in area postrema trigger vomiting.
 
-<p><img src="https://www.dropbox.com/s/j4voowccfeuwan6/serotonin_caudal.gif?dl=0"></p>
+<p><img src="https://pp.vk.me/c623822/v623822440/328b1/Ksmw98y3FRs.jpg"></p>
 
 ___________________________
 
