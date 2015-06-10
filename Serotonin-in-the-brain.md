@@ -116,6 +116,8 @@ ___________________________
 - Serotonin induces positive mood and affect cortex;
 - “This is the system where SSRIs work by inhibiting the transporter protein necessary for serotonin reuptake”.
 
+<p><img src="https://pp.vk.me/c623822/v623822440/328b9/Rk7ZB6s2MgY.jpg"></p>
+
 ___________________________
 
 <u>Rostral pathway</u> (from Raphe nuclei to 5 areas):
@@ -135,6 +137,10 @@ Uses 5HT1 receptors in thermoregulation.Ecstasy causes hyperthermia through her
 
 E. Raphe to suprachiasmatic nucleus:
 Uses 5 HT1.Important in sleep/wakefulness.Serotonin induces sleep-inject into brain-sleep occurs. Inhibit serotonin (by PCPA, inhibits Tryptophan hydroxylase and production of serotonin); no sleep and there is an increase in activity. But other neurotransmitter are also important in sleep. [6]
+
+<p><img src="https://pp.vk.me/c623822/v623822440/328c1/pHqZxPIaxIc.jpg"></p>
+
+
 __________________________________________________________________________________________________________________
 
 <strong> Serotonin in Basal Ganglia  </strong>
