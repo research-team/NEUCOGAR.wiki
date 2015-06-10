@@ -107,7 +107,7 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 
 ___________________________
 
-<u>Middle pathway</u> (from Raphe neurons to cerebral cortex and basal ganglia):
+<u>Middle pathway</u> (from Raphe neurons to cerebral cortex, cerebellum, basal ganglia):
 
 - Goes to cortex along with NE axons.;
 - Goes to basal ganglia along with DA & ACh neurons;
