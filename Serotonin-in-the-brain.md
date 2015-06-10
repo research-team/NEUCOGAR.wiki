@@ -101,9 +101,10 @@ Serotonin is released as neurotransmitter but also released non-synoptically thr
 - Causes contraction or uterine muscles cramps;
 - Causes some contraction of blood vessel walls" blood pressure”;
 - Causes mild motor neuron excitation.;
-- Stimulates release of endorphins that then inhibit pain messages.;
+- Stimulates release of endorphins that then inhibit pain messages;
 - 5HT3 receptors in area postrema trigger vomiting.
 
+<p><img src="https://www.dropbox.com/s/j4voowccfeuwan6/serotonin_caudal.gif?dl=0"></p>
 
 ___________________________
 
